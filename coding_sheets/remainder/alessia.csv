@@ -23,7 +23,7 @@ thread_number,primary_category,secondary_category,notes,not_genai_flag
 112092,No Engagement,"AI Assisted - Disclosed",,
 112226,Accepted and Applied,AI Reviewer,"Contributor updates PR description to address Copilot's mismatch comment, first Copilot suggestion (missing include) not addressed",
 112545,Rejected or Rebutted,AI Reviewer,"Contributor explains the text is already published and frozen, declining to apply Copilot's formatting suggestion",
-112843,Accepted and Applied,,,
+112843,Accepted and Applied,AI Reviewer,,
 113212,No Engagement,"AI Assisted - Disclosed",,
 113415,No Engagement,AI Reviewer,,
 113762,No Engagement,"AI Assisted - Disclosed","Contributor discloses Claude Opus 4.8 was used to generate the issue content and site analysis",

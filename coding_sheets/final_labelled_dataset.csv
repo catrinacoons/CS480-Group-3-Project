@@ -132,7 +132,7 @@ thread_number,set,coded_by,primary_category,secondary_category,not_genai_flag,co
 112720,remainder,catrina,,,Yes,,,,,,
 112778,remainder,adelle,Accepted and Applied,AI Reviewer,,,,,,,
 112783,remainder,julia,Accepted and Applied,AI Reviewer,,,,,,,
-112843,remainder,alessia,Accepted and Applied,,,,,,,,
+112843,remainder,alessia,Accepted and Applied,AI Reviewer,,,,,,,
 112893,remainder,catrina,Rejected or Rebutted,AI Reviewer,,,,,,,
 112913,irr,alessia and catrina,No Engagement,AI Reviewer,,No Engagement,AI Reviewer,,No Engagement,AI reviewer,
 112923,irr,alessia and catrina,No Engagement,AI Assisted - Disclosed,,No Engagement,AI Assisted - Disclosed,,No Engagement,"AI Assisted, disclosed",
