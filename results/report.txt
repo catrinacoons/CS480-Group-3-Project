@@ -1,0 +1,56 @@
+Input: coding_sheets/final_labelled_dataset.csv
+Threads in file: 245
+Excluded as Not-GenAI: 69
+Denominator (GenAI threads analyzed): N = 176
+
+T1 Primary category frequencies (N = 176)
+                           n  percent
+category                             
+Accepted and Applied      42     23.9
+Rejected or Rebutted      34     19.3
+Questioned or Discussed    8      4.5
+Tested or Verified         6      3.4
+Disclosure Requested       1      0.6
+No Engagement             85     48.3
+Total                    176    100.0
+
+T2 Secondary category frequencies (N = 176)
+                                 n  percent
+category                                   
+AI Reviewer                    131     74.4
+AI Assisted - Disclosed         43     24.4
+AI Assisted - Disclosed Later    2      1.1
+Total                          176    100.0
+
+T3 Primary x secondary (N = 176)
+secondary                AI Reviewer  AI Assisted - Disclosed  AI Assisted - Disclosed Later  Total
+primary                                                                                            
+Accepted and Applied              40                        2                              0     42
+Rejected or Rebutted              26                        7                              1     34
+Questioned or Discussed            4                        4                              0      8
+Tested or Verified                 3                        3                              0      6
+Disclosure Requested               0                        0                              1      1
+No Engagement                     58                       27                              0     85
+Total                            131                       43                              2    176
+
+T4 Primary category by strongest signal (N = 176)
+strongest_signal         ai_bot  ai_keyword  assisted_by_tag  linked_commit_only  Total
+primary                                                                                
+Accepted and Applied         39           3                0                   0     42
+Rejected or Rebutted         25           4                4                   1     34
+Questioned or Discussed       4           0                4                   0      8
+Tested or Verified            4           0                2                   0      6
+Disclosure Requested          0           1                0                   0      1
+No Engagement                56          10               19                   0     85
+Total                       128          18               29                   1    176
+
+T5 Secondary category by strongest signal (N = 176)
+strongest_signal               ai_bot  ai_keyword  assisted_by_tag  linked_commit_only  Total
+secondary                                                                                    
+AI Reviewer                       127           2                2                   0    131
+AI Assisted - Disclosed             1          14               27                   1     43
+AI Assisted - Disclosed Later       0           2                0                   0      2
+Total                             128          18               29                   1    176
+
+Data checks:
+  none
