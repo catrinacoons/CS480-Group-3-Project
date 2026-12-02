@@ -13,12 +13,12 @@ thread_number,field,coder_a,coder_b,adjudicator
 116317,Primary category,Accepted and Applied,No Engagement,Accepted and Applied
 116804,Primary category,Accepted and Applied,Rejected or Rebutted,Rejected or Rebutted
 117174,Primary category,Accepted and Applied,Rejected or Rebutted,Accepted and Applied
-117462,Primary category,False Positive,No Engagement,
+117462,Primary category,False Positive,No Engagement,False Positive
 118544,Primary category,Accepted and Applied,Tested or Verified,Tested or Verified
-105397,Secondary category,AI reviewer,"AI Assisted, disclosed",AI Reviewer
-108315,Secondary category,AI reviewer,"AI Assisted, disclosed",AI Reviewer
-109953,Secondary category,"AI Assisted, disclosed",AI reviewer,AI Reviewer
-114961,Secondary category,"AI Assisted, disclosed",False Positive, AI Assisted - Disclosed
-117462,Secondary category,False Positive,AI reviewer,
-114961,not_genai_flag,no,yes,
-117462,not_genai_flag,yes,no,Yes
+105397,Secondary category,AI Reviewer,AI Assisted - Disclosed,AI Reviewer
+108315,Secondary category,AI Reviewer,AI Assisted - Disclosed,AI Reviewer
+109953,Secondary category,AI Assisted - Disclosed,AI Reviewer,AI Reviewer
+114961,Secondary category,AI Assisted - Disclosed,False Positive,AI Assisted - Disclosed
+117462,Secondary category,False Positive,AI Reviewer,False Positive
+114961,not_genai_flag,No,Yes,No
+117462,not_genai_flag,Yes,No,Yes
