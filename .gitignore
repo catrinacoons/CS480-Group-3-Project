@@ -1,5 +1,13 @@
+# ignore tokens
 .env
+*.env
+# ignore caches and environments
+venv/
 .venv/
 __pycache__/
 *.pyc
+.DS_Store
+# raw material should be zipped
 comments.csv
+threads.csv
+threads_derived.csv
