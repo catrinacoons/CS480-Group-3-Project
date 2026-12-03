@@ -1,0 +1,9 @@
+# Requirements were pulled from provenance.json
+# Python 3.14.7     ... this can't be installed by pip, so it must be manually installed.
+PyGithub==2.10.0
+pydriller==2.12
+pandas==3.0.6
+rabbit-ng==3.0.0
+requests==2.32.3
+python-dotenv==1.1.0
+matplotlib==3.10.0
