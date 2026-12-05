@@ -95,7 +95,7 @@
 
     11. **Manual Coding** with the codebook (```docs/codebook.md```):
         * Open Coding (Everyone, 25 identical threads) -> draft codebook, version 0.9
-        * Pilot (Everyone, 30 identical threads)         -> codebook frozen, version 1.0
+        * Pilot (Everyone, 30 identical threads)         -> codebook frozen, version 1.0 (Adelle's pilot sheet has 29 threads; 89293 was not coded)
         * IRR (Two coders, 60 identical threads)         -> ```coding_sheets/irr/alessia.csv``` and ```coding_sheets/irr/catrina.csv``` 
         * Remainder (Four coders, 185 unique threads)   -> ```coding_sheets/remainder/```
 
