@@ -127,7 +127,7 @@
 
 * **Derived variables per thread** -> ```n_comments```,```n_participants```, ```n_ai_bot_comments```, ```n_genai_comments```, ```all_signals```, ```strongest_signal```, ```has_assisted_by_tag```, ```linked_flagged_commit```, ```is_merged```, ```censored```, ```days_open```, ```days_to_first_genai_comment```
 
-* **Validation** -> ```validation_sample.csv``` used 80 candidate threads (20 per signal type) and 40 non-candidate threads, which produced ```validation_results.json```
+* **Validation** -> ```validation_sample.csv``` used 80 candidate threads (20 per signal type) and 40 non-candidate threads, which produced ```validation_results.json``` (written by ```zephyr_build_dataset.py``` during Part 1 at number 7: ```python zephyr_mining.py build```)
 
 ### The Checkpoints
 
