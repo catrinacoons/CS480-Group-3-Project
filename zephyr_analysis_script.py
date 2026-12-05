@@ -163,7 +163,7 @@ def by_signal(df, column, order):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--labels", required=True, help="labeled dataset CSV")
-    ap.add_argument("--signals", help="optional CSV with a thread number column and strongest_signal, e.g. zephyr_derived.csv")
+    ap.add_argument("--signals", help="optional CSV with a thread number column and strongest_signal, e.g. final_dataset.csv")
     ap.add_argument("--out", default="results", help="output folder")
     args = ap.parse_args()
 
