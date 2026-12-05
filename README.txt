@@ -99,7 +99,7 @@
         * IRR (Two coders, 60 identical threads)         -> ```coding_sheets/irr/alessia.csv``` and ```coding_sheets/irr/catrina.csv``` 
         * Remainder (Four coders, 185 unique threads)   -> ```coding_sheets/remainder/```
 
-    12. ```python agreement.py```                       -> ```agreement_results/irr/``` and ```agreement_results/pilot/``` are used to calculate Cohen's kappa, the raw agreement, the confusion matrices, and build ```disagreements.csv``` as well as ```report.txt``` for each the irr and pilot
+    12. ```python agreement.py```                       -> ```agreement_results/irr/``` ```python agreement.py --set pilot --coders julia catrina```   -> ```agreement_results/pilot/``` These calculate Cohen's kappa, the raw agreement, the confusion matrices, and build ```disagreements.csv``` as well as ```report.txt``` for each the irr and pilot
 
     13. **Adjudication:** A third researcher resolves the 17 disagreement threads, found in ```agreement_results/irr/disagreements.csv```. The IRR and remainder labels were merged into ```coding_sheets/final_labelled_dataset.csv```, where the original IRR coder labels are kept in the three Coder A and Coder B columns. 
 
