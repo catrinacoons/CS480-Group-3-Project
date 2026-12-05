@@ -236,6 +236,7 @@ def main():
     lines += ["Data checks:"] + ([f"  - {p}" for p in problems] or ["  none"])
     report = "\n".join(lines)
     (out / "report.txt").write_text(report + "\n", encoding="utf-8")
+    print(f"results saved to {out}/")
     for p in problems:
         print(f"DATA CHECK: {p}", file=sys.stderr)
     return 1 if problems else 0
