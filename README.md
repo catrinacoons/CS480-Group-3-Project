@@ -6,11 +6,11 @@
 
 * **Period of time:** ```2022-09-21 00:00 UTC to 2026-09-21 00:00 UTC```
 
-  *  We are mining the last 4 years of the public zephyr Github repository, for the project: How Are GenAI Outputs Evaluated in Zephyr Development.
+  *  We are mining the last 4 years of the public zephyr Github repository, for the project: How Are Gen-AI Outputs Evaluated in Zephyr Development.
 
 * **Unit of Analysis:** The conversation thread (an issue or pull request together with all of its issue comments and inline review comments).
 
-* **Goal:** Understand how Zephyr contributors assess, verify, correct, or reject GenAI-generated suggestions during software development.
+* **Goal:** Understand how Zephyr contributors assess, verify, correct, or reject Gen-AI-generated suggestions during software development.
 
 
 
@@ -123,7 +123,7 @@
         
       * Excluded automation bots (account type Bot, `[bot]` suffix, known Zephyr automation accounts, RABBIT); AI-assistant bots were identified and kept.
   
-      * Threads with at least 1 GenAI signal, were also kept. 
+      * Threads with at least 1 Gen-AI signal, were also kept. 
 
 * **Derived variables per thread** -> ```n_comments```,```n_participants```, ```n_ai_bot_comments```, ```n_genai_comments```, ```all_signals```, ```strongest_signal```, ```has_assisted_by_tag```, ```linked_flagged_commit```, ```is_merged```, ```censored```, ```days_open```, ```days_to_first_genai_comment```
 
@@ -139,8 +139,8 @@
 | After deduplication | 67,036 | 496,268 | | |
 | After observation period filter | 67,036 | 496,268 | | |
 | After exclusions (the automation bots) | 62,408 | 414,584 | | |
-| Final observations (the GenAI candidates) | 3,065 | 49,833 | | |
-| Commits with GenAI signals | | | 3,148 | |
+| Final observations (the Gen-AI candidates) | 3,065 | 49,833 | | |
+| Commits with Gen-AI signals | | | 3,148 | |
 | Unique authors sent to RABBIT | | | | 922 |
 | Coding sample threads | 300| | | |
 | Validation sample threads | 120 | | | | 
@@ -153,8 +153,8 @@
 | Validation sample threads (80 candidate and 40 non-candidates) | 120 |
 | Used for codebook development (open coding 25 and pilot 30) | 55 |
 | Threads coded with frozen codebook, version 1.0 (IRR 60 and remainder 185) | 245 |
-| Non-GenAI threads excluded (False Positive) | 69 |
-| **Observations used in the analysis (GenAI threads)** | **176** |
+| Non-Gen-AI threads excluded (False Positive) | 69 |
+| **Observations used in the analysis (Gen-AI threads)** | **176** |
 
 * **Validation results:** Precision = 0.75 overall (ai_bot = 1.00, ai_keyword = 0.90, assisted_by_tag = 0.85, linked_commit_only = 0.25), and the miss rate = 0.025.
 
